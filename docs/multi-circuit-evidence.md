@@ -32,6 +32,8 @@ The technician does any physical work, such as looping or reseating, separately.
 
 Each end's UP/DOWN state is reported independently. Missing or unreadable data stays marked as unverified rather than being treated as healthy. A looped UP/DOWN result is troubleshooting evidence, not proof the circuit is fixed.
 
+> **Copyable handoff.** After the stats, Multifab prints the local switch and room once, then lists each local port beside its far-end switch, port, and recorded room. Technicians can copy those details into ticket notes or use the endpoint in a CLI command without looking up the far-end room separately.
+
 ## Finding the ports on the switch
 
 ![Schematic port map with the ticket's ports highlighted](images/multifab-03-port-map.png)
