@@ -1,4 +1,4 @@
-# Ladder — learning where automation should stop
+# Ladder — lessons learned
 
 [Back to portfolio](../README.md)
 
