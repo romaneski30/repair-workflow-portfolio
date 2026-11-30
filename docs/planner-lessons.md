@@ -1,26 +1,35 @@
-# Troubleshooting planner: lessons learned
+# Ladder — lessons learned
 
 [Back to portfolio](../README.md)
 
-## What I wanted
+I wanted to reduce ticket-preparation work. 
 
-A note-preparation tool handled tasks with an existing diagnosis. I hoped a planner could suggest next troubleshooting steps for other tasks and save more preparation time.
+**A fellow technician's fine-tuned script determines if circuit is unhealthy and offers diagnosis;  Otherwise, Ladder follows the troubleshooting progression based on recorded past repairs.**
 
-## What did not fit
+**Clean remaining end(s) → swap the BDF-side optic → swap the other end → FIP/OX1 pathway inspection.**
 
-People can take different reasonable approaches to troubleshooting. A suggestion that seems useful to its author can feel prescriptive to the person doing the work.
+This was implemented planning logic, not an automatic repair or a universal troubleshooting procedure.
 
-In repeated trials, I found that the task assignee was not always the person who would actually perform the repair. Tailoring suggestions to the assignee therefore did not reliably solve the problem.
+## My attempt to adapt it
 
-## What I decided
+A new influx of tickets lacked clear guidance for every situation. Technicians developed individual preferences, while random ticket ownership did not reliably identify who would actually do the work.
 
-I paused the planned integration. I wanted to save technicians time, not tell them how to troubleshoot. A script can work as designed and still be a poor fit for how people work.
+I used interactive HTML comparisons, per-ticket notes, ticket groupings and repeated bulk runs to try to accommodate those differences.
 
-## What I would check first next time
+![Saved comparison showing the reviewer’s interpretation of cleaning with additional inspection](images/ladder-method-review.png)
 
-- Who actually performs the task, rather than just who is assigned to it.
-- Which steps people agree can be standardized.
-- What evidence a suggestion needs.
-- Where the tool should stop and let the technician choose.
+![Saved review about assisting technicians rather than enforcing a repair sequence](images/ladder-assist-review.png)
 
-The proposed integration was not rolled out as part of the coordinated toolkit. This page does not rank technicians or treat disagreement alone as proof that their diagnosis was wrong. Exact trial counts and internal examples are kept out of this review copy.
+![Saved review considering missing readings as a reason for no proposal](images/ladder-missing-data-review.png)
+
+![Chronological crops of three saved bulk comparison reports](images/ladder-bulk-attempts.png)
+
+*Later batches had poorer agreement despite revisions. These are different batches and comparison labels—not a controlled diagnostic-accuracy score.*
+
+## What I learned
+
+In practice, the results became less accurate for my intended use. I could not continue tailoring the tool without overstepping technicians' workflows, so I stopped rather than impose a process they had not agreed to follow.
+
+My contribution was defining the problem, integrating the existing health reader, designing and using the reviews, challenging the results, and recognizing the limit. Metamate 3 assisted implementation and revisions.
+
+*Images are new captures of saved review HTML, cropped and opaque-redacted—not original screenshots from the testing sessions. Saved text and labels are retained; captions, theme styling and answer-box sizing were adjusted for viewing. No operational source is included.*
