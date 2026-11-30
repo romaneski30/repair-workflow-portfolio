@@ -2,7 +2,7 @@
 
 [Back to portfolio](../README.md)
 
-I wanted to reduce ticket-preparation work. Ladder combined another technician's fine-tuned circuit-health and diagnostic script with the team's relatively standardized troubleshooting progression.
+I wanted to reduce ticket-preparation work. 
 
 **A fellow technician's fine-tuned script determines if circuit is unhealthy and offers diagnosis;  Otherwise, Ladder follows the troubleshooting progression based on recorded past repairs.**
 
